@@ -23,6 +23,7 @@ Maintained by [Carver Agents](https://carveragents.ai) and [Testfold](https://te
 - [Verifying AI-Generated Code](#verifying-ai-generated-code)
 - [Regulatory and Compliance Verification](#regulatory-and-compliance-verification)
 - [Safety-Critical Systems](#safety-critical-systems)
+- [Research: Agent Verification](#research-agent-verification)
 - [Talks and Presentations](#talks-and-presentations)
 - [Books](#books)
 - [Courses](#courses)
@@ -84,6 +85,9 @@ Maintained by [Carver Agents](https://carveragents.ai) and [Testfold](https://te
 - [Antithesis](https://antithesis.com/) - Autonomous deterministic simulation testing platform.
 - [Testing Distributed Systems w/ Deterministic Simulation](https://thestrangeloop.com/2014/testing-distributed-systems-w-slash-deterministic-simulation.html) - Will Wilson's classic FoundationDB talk (Strange Loop 2014).
 - [What's the big deal about Deterministic Simulation Testing?](https://notes.eatonphil.com/2024-08-20-deterministic-simulation-testing.html) - Phil Eaton's accessible introduction.
+- [Deterministic Simulation Testing (martinfowler.com)](https://martinfowler.com/articles/deterministic-simulation-testing.html) - Nov 2026 explainer built on a quorum key-value store, with Java code from Tickloom.
+- [OpenDST](https://github.com/pingidentity/opendst) - DST for Java using a deterministic virtual-thread scheduler.
+- [simloom](https://pypi.org/project/simloom/) - DST for Python asyncio: seeded schedules, fault injection, replay (pre-alpha).
 - [TigerBeetle VOPR](https://github.com/tigerbeetle/tigerbeetle) - Simulation-tested financial database.
 - [madsim](https://github.com/madsim-rs/madsim) - Deterministic simulator for Rust distributed systems.
 
@@ -136,6 +140,7 @@ Maintained by [Carver Agents](https://carveragents.ai) and [Testfold](https://te
 
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) - Canonical LLM risk list.
 - [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/) - Peer-reviewed risk taxonomy (ASI01-ASI10) for agents that plan, call tools and act.
+- [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/) - Risk list for Model Context Protocol servers, clients and tool integrations.
 - [Keycard](https://keycard.ai/) - Runtime, task-scoped authorization and identity for agents.
 - [MITRE ATLAS](https://atlas.mitre.org/) - Adversarial threat landscape for AI systems.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Programmable guardrails for LLM apps.
@@ -158,6 +163,7 @@ Maintained by [Carver Agents](https://carveragents.ai) and [Testfold](https://te
 ## Regulatory and Compliance Verification
 
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) - US framework for AI risk.
+- [NIST AI Agent Standards Initiative](https://www.nist.gov/caisi/ai-agent-standards-initiative) - CAISI program on agent security, identity and interoperability standards.
 - [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) - Official text of Regulation (EU) 2024/1689.
 - [ISO/IEC 42001](https://www.iso.org/standard/81230.html) - AI management system standard.
 - [OSCAL](https://pages.nist.gov/OSCAL/) - NIST machine-readable control and assessment language.
@@ -172,6 +178,16 @@ Maintained by [Carver Agents](https://carveragents.ai) and [Testfold](https://te
 - [NASA Software Engineering Handbook](https://swehb.nasa.gov/) - NASA's verification and validation practices.
 - [Engineering a Safer World (STAMP/STPA)](https://library.oapen.org/handle/20.500.12657/26043) - Nancy Leveson's systems safety approach (free, open access).
 
+## Research: Agent Verification
+
+- [Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents](https://arxiv.org/abs/2603.20449) - Tool-use policies compiled to SMT constraints and checked with Z3 before each tool call.
+- [Agent-C](https://arxiv.org/abs/2512.23738) - DSL and runtime monitor enforcing temporal safety properties on agent tool calls.
+- [Formal Runtime Verification for Tool-Using LLM Agents](https://arxiv.org/abs/2610.09793) - Metric first-order temporal logic monitors evaluated on AgentDojo and STAC traces (CPSIoTSec '26).
+- [Soteria](https://arxiv.org/abs/2611.17880) - Formally verified planning with runtime enforcement for LLM agents.
+- [Agent Behavioral Contracts](https://arxiv.org/abs/2602.22302) - Formal specification and runtime enforcement of agent behavior.
+- [ToolGate](https://arxiv.org/abs/2601.04688) - Hoare-style contracts for verified tool execution.
+- [AI Agent Verification in December 2026](https://andriybatutin.substack.com/p/ai-agent-verification-in-december) - Survey of the market: runtime gates, pre-deploy evals, monitors (AWS Greenlight, Fidian, White Circle).
+
 ## Talks and Presentations
 
 ### Agent and AI-code verification
@@ -184,6 +200,12 @@ Maintained by [Carver Agents](https://carveragents.ai) and [Testfold](https://te
 - [The Great Loops Debate](https://ai.engineer/talks/the-great-loops-debate-dex-horthy-geoff-huntley-ian-livingstone-greg-pstrucha-moderated-by-allie) - Oxford-style debate on agent loops, verification and agentic back pressure.
 - [Developer Experience in the Age of AI Coding Agents](https://ai.engineer/talks/developer-experience-in-the-age-of-ai-coding-agents) - Max Kanat-Alexander (Capital One), AI Engineer Code 2025.
 - [Vision: Zero Bugs](https://ai.engineer/talks/vision-zero-bugs) - Johann Schleier-Smith (Temporal) on AI making high-assurance engineering practical.
+- [Guide, Verify, Solve](https://ai.engineer/talks/guide-verify-solve-the-engineering-discipline-agentic-development-demands) - Anirban Chatterjee (Sonar), AI Engineer World's Fair 2026. Verification debt, and remediation loops tied to release criteria.
+- [Ensuring your code works when AI testing isn't enough](https://www.youtube.com/watch?v=9RzqagabeOk) - Simon Willison, Microsoft Build 2026. Verification patterns for agentic engineering.
+- [You Can't Read Code Anymore: Verifying Software in the Age of AI](https://qconsf.com/presentation/nov2026/you-cant-read-code-anymore-verifying-software-age-ai) - QCon SF 2026, for engineering leaders facing the human-review ceiling.
+- [Teach Your Agent to Prove It's Done](https://zackproser.com/speaking/teach-your-agent-to-prove-its-done) - Zack Proser and Nick Nisi workshop on verification loops for coding agents (AI Engineer NYC).
+- [We won, what now?](https://antithesis.com/bugbash/talks/we-won-what-now/) - Will Wilson, BugBash 2026, on correctness going mainstream with AI coding.
+- [BugBash 2026 agenda](https://antithesis.com/bugbash/conference2026/agenda/) - Antithesis's correctness conference, with talks and formal methods seminars.
 - [AI Engineer YouTube channel](https://www.youtube.com/@aidotengineer) - Full archive of AI Engineer conference talks.
 
 ### Classic verification talks
